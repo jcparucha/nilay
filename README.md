@@ -59,6 +59,7 @@ cp .env.example .env
 php artisan key:generate
 php artisan migrate
 
+# To install NativePHP resources
 php artisan native:install
 ```
 
@@ -67,7 +68,11 @@ php artisan native:install
 Start the Jump command, then scan the QR code with the Jump app on your phone:
 
 ```bash
+# if using real device (Android or IOS)
 php artisan native:jump
+
+# if using Android or IOS emulator
+php artisan native:run
 ```
 
 ## Development
